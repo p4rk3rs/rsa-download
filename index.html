@@ -113,6 +113,15 @@ html.phone .desk-only { display: none !important; }
 .hero h1 { padding: 32px 0 16px; text-align: center; font-weight: 700; color: var(--h1);
   font-size: clamp(35px, 3.524vw + 21.26px, 72px); line-height: 1.5; letter-spacing: -1.44px; }
 .hero .sub { text-align: center; color: var(--quiet); font-weight: 500; font-size: clamp(13.5px, 0.235vw + 12.6px, 16px); line-height: 1.5; max-width: 560px; padding: 0 16px; }
+.promo { position: relative; margin: 8px auto 28px; height: min(78vh, 760px); aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden;
+  background: #03060c; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 40px 120px rgba(0,0,0,.45); }
+.promo video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.promo .snd { position: absolute; right: 14px; bottom: 14px; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 12px;
+  border: 0; border-radius: 20px; background: rgba(10,16,26,.72); color: #f1f7fa; font: 600 14px/1 inherit; cursor: pointer;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+.promo .snd svg { width: 18px; height: 18px; }
+.promo .snd .on { display: none; } .promo.unmuted .snd .on { display: block; } .promo.unmuted .snd .off { display: none; }
+@media (max-width: 1023px) { .promo { height: auto; width: min(100% - 32px, 440px); border-radius: 22px; margin: 4px auto 20px; } }
 
 .dl-row { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }
 .dl { display: flex; flex-direction: column; align-items: center; gap: 10px; }
@@ -329,6 +338,17 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
 
 <main>
   <section class="hero" id="download">
+    <div class="promo" id="promo">
+      <video src="promo.mp4" poster="promo-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Nine2Five in 16 seconds: one ping buys in every account, and it sells for you when the split rounds up."></video>
+      <button class="snd" type="button" aria-label="Turn sound on">
+        <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+        <span>Sound</span>
+      </button>
+      <script>(function(){var b=document.getElementById('promo'),v=b.querySelector('video'),k=b.querySelector('.snd');
+        k.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}b.classList.toggle('unmuted',!v.muted);
+        k.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off');});})();</script>
+    </div>
     <div class="appicon">
       <img class="tile" src="icon-256.png" width="84" height="84" alt="">
       <p>Nine2Five</p>
