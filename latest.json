@@ -1,1 +1,1 @@
-{"version": "1.3.4", "mac_version": "1.3.4", "win_version": "1.3.4", "mac_mb": 119, "mac_intel_mb": 133, "win_mb": 70, "files": {"apple_silicon": "RSA-1.3.4-mac-apple-silicon.dmg", "intel": "RSA-1.3.4-mac-intel.dmg", "windows": "RSA-1.3.4-windows-setup.exe"}}
+{"version": "1.3.5", "mac_version": "1.3.5", "win_version": "1.3.5", "mac_mb": 119, "mac_intel_mb": 133, "win_mb": 70, "files": {"apple_silicon": "RSA-1.3.5-mac-apple-silicon.dmg", "intel": "RSA-1.3.5-mac-intel.dmg", "windows": "RSA-1.3.5-windows-setup.exe"}}
