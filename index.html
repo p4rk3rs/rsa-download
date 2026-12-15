@@ -13,16 +13,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Download the Nine2Five Bot</title>
-<meta name="description" content="Our bot, built for Nine2Five members. When Nine2Five posts a reverse split play, our bot buys it in every brokerage account you add, in seconds. Mac and Windows. Included with Nine2Five Premium: first month free, then $50 a month.">
+<meta name="description" content="Our bot, built for Nine2Five members. When Nine2Five posts a reverse split, our bot buys it in every brokerage account you add, in seconds. Mac and Windows. Included with Nine2Five Premium: first month free, then $50 a month.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nine2Five">
-<meta property="og:title" content="Our Pros Post the Play. Every Account Buys It.">
-<meta property="og:description" content="Nine2Five's pros find reverse split plays. Our bot buys each one in every brokerage account you add, in seconds. Mac and Windows. First month free.">
+<meta property="og:title" content="Our Pros Post the Split. Every Account Buys It.">
+<meta property="og:description" content="Nine2Five's pros find reverse splits. Our bot buys each one in every brokerage account you add, in seconds. Mac and Windows. First month free.">
 <meta property="og:url" content="https://nine2five.live/">
 <meta property="og:image" content="https://nine2five.live/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nine2Five: our pros post the play, every account buys it">
+<meta property="og:image:alt" content="Nine2Five: our pros post the split, every account buys it">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nine2five.live/og.png">
 <link rel="canonical" href="https://nine2five.live/">
@@ -183,6 +183,32 @@ html.phone .dlbox.open .dl-toggle .chev { transform: rotate(180deg); }
 .explain .proof span { font-size: 13px; line-height: 18px; color: var(--quiet); }
 .explain .proof .win { background: var(--green-bg); }
 .explain .proof .win b { color: var(--green); }
+.months { margin: 40px auto 0; text-align: left; }
+.months h3 { font-size: clamp(18px, 0.571vw + 15.8px, 24px); line-height: 32px; font-weight: 700; letter-spacing: -0.02em; color: var(--black); text-align: center; }
+.months-sub { margin-top: 4px; font-size: 14px; line-height: 20px; color: var(--quiet); text-align: center; }
+.months { position: relative; }
+.month { position: relative; border-bottom: 1px solid var(--ring); }
+.month:first-of-type { margin-top: 16px; border-top: 1px solid var(--ring); }
+.month summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 16px; padding: 18px 4px; }
+.month summary::-webkit-details-marker { display: none; }
+.month .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--ring); }
+.month.live .dot { background: var(--green); box-shadow: 0 0 0 4px var(--green-bg); }
+.month .m-l { flex: 1; min-width: 0; }
+.month .m-name { font-size: 18px; line-height: 24px; font-weight: 700; color: var(--black); letter-spacing: -0.02em; }
+.month .m-name em { font-style: normal; font-size: 12px; line-height: 18px; font-weight: 700; padding: 1px 6px; margin-left: 6px; vertical-align: 2px; color: var(--quiet); border: 1px solid var(--ring); border-radius: 4px; }
+.month.live .m-name em { color: var(--green); background: var(--green-bg); border-color: transparent; }
+.month .m-meta { margin-top: 2px; font-size: 13px; line-height: 18px; color: var(--quiet); }
+.month .m-r { text-align: right; display: flex; flex-direction: column; }
+.month .m-r b { font-size: clamp(20px, 1.2vw + 14px, 26px); line-height: 1.15; font-weight: 700; color: var(--green); letter-spacing: -0.02em; }
+.month .m-r span { font-size: 12px; line-height: 16px; color: var(--quiet); }
+.month .chev { width: 18px; height: 18px; color: var(--chev); flex: none; transition: transform .2s; }
+.month[open] .chev { transform: rotate(90deg); }
+.month ul { list-style: none; margin: 0; padding: 0 4px 18px 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; }
+.month li { display: flex; justify-content: space-between; font-size: 14px; line-height: 22px; color: var(--body); border-bottom: 1px dashed var(--line); }
+.month li span { font-weight: 700; color: var(--black); }
+.month li i { font-style: normal; font-weight: 500; color: var(--quiet); margin-left: 4px; }
+.month li b { font-weight: 500; color: var(--black); font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) { .month ul { grid-template-columns: 1fr; } .month summary { gap: 12px; } }
 .explain .fine-print { margin-top: 8px; font-size: 12px; line-height: 18px; color: var(--quiet); }
 .safety { padding: 64px var(--gutter) 0; }
 .safety ul { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
@@ -353,8 +379,8 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
       <img class="tile" src="icon-256.png" width="84" height="84" alt="">
       <p>Nine2Five</p>
     </div>
-    <h1>Our Pros Post the Play.<br>Every Account Buys It.</h1>
-    <p class="sub">Nine2Five's pros find reverse split plays. Our bot buys each one in every brokerage account you add, in seconds. You just tap Approve.</p>
+    <h1>Our Pros Post the Split.<br>Every Account Buys It.</h1>
+    <p class="sub">Nine2Five's pros find reverse splits. Our bot buys each one in every brokerage account you add, in seconds. You just tap Approve.</p>
 
     <div class="dlbox" id="dlbox">
       <!-- phone: hand the page to a computer instead of offering desktop installers -->
@@ -416,15 +442,27 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
 
   <!-- Why it matters, without the mechanics -->
   <section class="explain" id="what">
-    <h2 class="sec-h">The Play Most Traders Miss</h2>
-    <p class="lead">Reverse split plays open and close fast, and every account you add is another shot at the payout. Placing them by hand, one brokerage at a time, is how people miss the window.</p>
-    <p class="lead"><b>Nine2Five's pros find the plays. The bot buys them in every account at once.</b></p>
+    <h2 class="sec-h">The Split Most Traders Miss</h2>
+    <p class="lead">Reverse splits open and close fast, and every account you add is another shot at the payout. Placing them by hand, one brokerage at a time, is how people miss the window.</p>
+    <p class="lead"><b>Nine2Five's pros find the splits. The bot buys them in every account at once.</b></p>
     <div class="proof">
-      <div><span>Most Plays</span><b>A Few Dollars</b><span>Per account</span></div>
-      <div><span>Every Account You Add</span><b>Another Payout</b><span>Same play, more accounts</span></div>
-      <div class="win"><span>The Best Ones</span><b>$100+</b><span>Per account</span></div>
+      <div><span>Most Splits</span><b>$4+</b><span>Per account</span></div>
+      <div><span>Every Account You Add</span><b>More Profit</b><span>Same split, more accounts</span></div>
+      <div class="win"><span>The Best Ones</span><b>$20+</b><span>Per account</span></div>
     </div>
-    <p class="fine-print">Results vary by play. Past plays don't promise future results.</p>
+    <div class="months">
+      <h3>Results by Month</h3>
+      <p class="months-sub">What the round-ups paid per account, newest first. Tap a month to see every split.</p>
+      <details class="month live">
+        <summary><span class="dot" aria-hidden="true"></span><div class="m-l"><p class="m-name">December <em>So Far</em></p><p class="m-meta">8 splits confirmed rounding &middot; Expected, about $321 at 10 accounts</p></div><div class="m-r"><b>$32.12</b><span>Per account</span></div><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary>
+        <ul><li><span>PCSA</span><b>$12.56</b></li><li><span>GMHS</span><b>$6.30</b></li><li><span>AIFC</span><b>$3.67</b></li><li><span>ZCMD</span><b>$3.44</b></li><li><span>TGHL</span><b>$2.52</b></li><li><span>IGC</span><b>$1.62</b></li><li><span>VIVK</span><b>$1.40</b></li><li><span>OGEN</span><b>$0.61</b></li></ul>
+      </details>
+      <details class="month">
+        <summary><span class="dot" aria-hidden="true"></span><div class="m-l"><p class="m-name">November <em>Final</em></p><p class="m-meta">10 round-ups &middot; About $320 at 10 accounts</p></div><div class="m-r"><b>$32.04</b><span>Per account</span></div><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary>
+        <ul><li><span>JOB <i>1:30</i></span><b>$5.80</b></li><li><span>GDHG <i>1:80</i></span><b>$4.74</b></li><li><span>GOVX <i>1:24</i></span><b>$3.52</b></li><li><span>SGLY <i>1:10</i></span><b>$3.51</b></li><li><span>LOBO <i>1:10</i></span><b>$3.33</b></li><li><span>XXII <i>1:58</i></span><b>$2.85</b></li><li><span>NCT <i>1:8</i></span><b>$2.80</b></li><li><span>EDBL <i>1:5</i></span><b>$2.76</b></li><li><span>CYAB <i>1:30</i></span><b>$2.03</b></li><li><span>MASK <i>1:25</i></span><b>$0.70</b></li></ul>
+      </details>
+    </div>
+    <p class="fine-print">Results vary by split. Past splits don't promise future results.</p>
   </section>
 
   <!-- Featured-card pattern: what the bot does, each on a crop of the real screen -->
@@ -480,7 +518,7 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
     <h2 class="sec-h">Your Money Stays Yours</h2>
     <ul>
       <li><b>It Can't Move Money</b> The bot has no way to transfer, withdraw or deposit. It only places stock buys and sells.</li>
-      <li><b>You Approve Every Trade</b> Each play waits for your OK. Auto-Send stays off until you turn it on, and even then it only trades within the max price and shares you set.</li>
+      <li><b>You Approve Every Trade</b> Each split waits for your OK. Auto-Send stays off until you turn it on, and even then it only trades within the max price and shares you set.</li>
       <li><b>Your Logins Stay on Your Computer</b> They're saved on your own computer and go straight to your brokerage. Nine2Five never sees them.</li>
       <li><b>It Signs In Like You Do</b> The bot uses your brokerage's own sign-in and places the same kind of order you would.</li>
       <li><b>Stop Any Time</b> Close the app, or switch any account off in Accounts, and it does nothing.</li>
