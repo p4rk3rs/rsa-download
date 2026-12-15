@@ -375,6 +375,22 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
 .faq p { padding: 0 0 20px; max-width: 640px; color: var(--body); font-size: 16px; line-height: 26px; }
 @media (max-width: 760px) { .bk-grid { grid-template-columns: 1fr 1fr; } .bk { margin-top: 56px; padding-bottom: 48px; } }
 @media (max-width: 420px) { .bk-grid li { padding: 10px; gap: 10px; } .bk-grid b { font-size: 15px; } }
+
+/* ---- one big app screenshot ---- */
+.screen.main { width: min(1100px, 100% - 32px); box-sizing: border-box; }
+.screen.main .pic { width: 100%; }
+
+/* ---- member reviews ---- */
+.reviews { max-width: 1040px; margin: 72px auto 0; padding: 0 var(--gutter); box-sizing: content-box; text-align: center; }
+.rv-sub { margin-top: 4px; font-size: 15px; line-height: 22px; color: var(--quiet); }
+.rv-sub a { color: var(--body); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--ul); }
+.rv-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; }
+.rv-grid figure { margin: 0; padding: 20px; border: 1px solid var(--ring); border-radius: 14px; display: flex; flex-direction: column; gap: 12px; }
+.rv-grid .stars { font-size: 15px; letter-spacing: 2px; color: var(--black); }
+.rv-grid blockquote { margin: 0; flex: 1; font-size: 15px; line-height: 24px; color: var(--body); }
+.rv-grid figcaption { font-size: 13px; line-height: 18px; color: var(--quiet); }
+.rv-grid figcaption b { font-weight: 700; color: var(--black); }
+@media (max-width: 900px) { .rv-grid { grid-template-columns: 1fr; } .reviews { margin-top: 56px; } }
 </style>
 </head>
 <body>
@@ -470,9 +486,7 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
 
     <!-- the app, where Autopilot shows its row of phone screens -->
     <div class="screens" aria-label="Our bot">
-      <div class="screen side l down"><div class="pic"><img src="hero.jpg" width="1960" height="1070" alt="Left side of our bot: the sidebar with Auto-Send, Home, Accounts, History, and the Brokerages list."></div></div>
       <div class="screen main up"><div class="pic"><img src="hero.jpg" width="1960" height="1070" alt="Our bot: the Home screen with a buy filled in all seven accounts across Robinhood, Public and Fidelity, with the New Order panel open."></div></div>
-      <div class="screen side r down"><div class="pic"><img src="hero.jpg" width="1960" height="1070" alt="Right side of our bot: the New Order panel with Buy, Symbol, Shares per Account and the accounts it will send to."></div></div>
     </div>
     <p class="screens-cap"><a href="hero.jpg" target="_blank" rel="noopener">Open Full Size</a></p>
   </section>
@@ -500,6 +514,17 @@ footer .fine a { text-decoration: underline; text-underline-offset: 2px; }
       </details>
     </div>
     <p class="fine-print">Results vary by split. Past splits don't promise future results.</p>
+  </section>
+
+  <!-- Member reviews, word for word from Whop -->
+  <section class="reviews" id="reviews">
+    <h2 class="sec-h">What Members Say</h2>
+    <p class="rv-sub">5.0 from 3 reviews on <a href="https://whop.com/ninetwofive/reviews/">Whop</a></p>
+    <div class="rv-grid">
+      <figure><p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote>Super easy to make extra money every month without having to do anything. The bot buys and sells all reverse split plays on its own which has saved me about an hour a day not having to do it manually. The dashboard also makes it easy to track total profit. Plus I've already made my money back I spent on the monthly subscription. Setup was super easy too, only took about 10 minutes.</blockquote><figcaption><b>@adamsadov</b> &middot; Written 1 week after purchase</figcaption></figure>
+      <figure><p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote>Great product! Saved me so much time instead of manually doing the plays. Takes me a few minutes each day and the gains add up. Easy to set up as well! Recommend it to all who do reverse splits.</blockquote><figcaption><b>@maranane</b> &middot; Written 5 days after purchase</figcaption></figure>
+      <figure><p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote>Honestly a game changer. I run a bunch of accounts and used to skip reverse split plays because entering them one by one took forever. Now I put a trade in once and it hits every account, and even grabs plays even when I’m busy. Small wins on every account add up fast. Setup was easy and support actually answers. 10/10</blockquote><figcaption><b>@veesacc</b> &middot; Written 2 days after purchase</figcaption></figure>
+    </div>
   </section>
 
   <!-- Featured-card pattern: what the bot does, each on a crop of the real screen -->
